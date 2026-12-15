@@ -7,11 +7,11 @@
     }
     .bold {
       font-weight: 600;
-      fill: #ffffff;
+      fill: #72f2c8;
     }
     @media (prefers-color-scheme: light) {
       .text { fill: #24292f; }
-      .bold { fill: #000000; }
+      .bold { fill: #f2a2d4; }
     }
   </style>
 
