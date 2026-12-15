@@ -2,20 +2,14 @@
   <img src="./aurora-banner.gif" alt="Banner Aurora" width="100%">
 </p>
 
-<table>
-  <tr>
-    <td width="40%" valign="middle">
-      <h3>hi, i'm victoria!</h3>
-      <p>cs student at puc-sp</p>
-      <a href="https://www.linkedin.com/in/victoria-tavares-877808411/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-72f2c8?style=for-the-badge" alt="LinkedIn" /></a>
-      <a href="mailto:victoriaspina08@gmail.com"><img src="https://img.shields.io/badge/Email-f2a2d4?style=for-the-badge" alt="Email" /></a>
-    </td>
-    <td width="60%" valign="middle">
-      <p>i'm into <b>software development</b> and <b>data analysis</b>.</p>
-      <p>most of my projects here are university assignments so far, but i'm currently working on two web apps of my own: a <b>lunch calendar</b> and a <b>journaling</b> app.</p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img align="right" width="60%" src="./about.svg" alt="About me" />
+  <h3>hi, i'm victoria!</h3>
+  <p>cs student at puc-sp</p>
+  <a href="https://www.linkedin.com/in/victoria-tavares-877808411/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-72f2c8?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:victoriaspina08@gmail.com"><img src="https://img.shields.io/badge/Email-f2a2d4?style=for-the-badge" alt="Email" /></a>
+  <br /><br />
+</div>
 
 <br />
 
