@@ -3,7 +3,7 @@
 </p>
 
 <div align="center">
-  <img align="right" width="60%" src="./about.svg" alt="About me" />
+  <img align="right" width="60%" src="./about.svg?v=2" alt="About me" />
   <h3>hi, i'm victoria!</h3>
   <p>cs student at puc-sp</p>
   <a href="https://www.linkedin.com/in/victoria-tavares-877808411/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-72f2c8?style=for-the-badge" alt="LinkedIn" /></a>
